@@ -1,0 +1,13 @@
+image_id,n_objects,mean_area,density_class,quality_flag
+test_000,8,200.25,sparse,ok
+test_001,14,215.571,normal,ok
+test_002,25,239.08,normal,ok
+test_003,19,218.211,normal,ok
+test_004,42,348.357,dense,ok
+test_005,15,447.267,normal,ok
+test_006,8,210.5,sparse,ok
+test_007,23,214.652,normal,ok
+test_008,23,249.13,normal,ok
+test_009,21,189.571,normal,ok
+test_010,35,394.771,dense,ok
+test_011,18,218.333,normal,ok

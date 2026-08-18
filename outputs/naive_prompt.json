@@ -1,0 +1,15 @@
+{
+  "prompt": "Describe the image.",
+  "response_run_1": {
+    "image": {
+      "type": "photography",
+      "description": "The image appears to be a night sky photograph, featuring several bright blue points of light scattered across a dark background. These points of light are likely stars or artificial light sources, such as distant galaxies or nebulae, captured in a long-exposure photograph. The distribution of the points suggests a random pattern, typical of a deep-sky image where the camera captures faint celestial objects over a long period to enhance their visibility."
+    }
+  },
+  "response_run_2": {
+    "image": {
+      "type": "photography",
+      "description": "The image appears to be a night sky photograph, featuring several bright blue points of light scattered across a dark background. These points of light are likely stars or artificial light sources, such as distant galaxies or nebulae, captured in a long-exposure photograph. The distribution of the points suggests a random pattern, typical of a deep-sky image where the camera captures faint celestial objects over a long period to enhance their visibility."
+    }
+  }
+}

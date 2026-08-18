@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "n_objects": 9,
+    "mean_area": 145.66666666666666,
+    "mean_eccentricity": 0.4970625834627565,
+    "mean_solidity": 0.9383480333363325,
+    "mean_intensity": 0.26059025526046753
+  },
+  "llm_record": {
+    "n_objects": 9,
+    "shape_regularity": "irregular",
+    "quality_flag": "uncertain"
+  }
+}

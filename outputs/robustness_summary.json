@@ -1,0 +1,30 @@
+{
+  "selected_image": "val_000.png",
+  "corruptions": {
+    "blur": {
+      "classical_dice": 0.9187634802300504,
+      "classical_iou": 0.8497340427530132,
+      "unet_dice": 0.8352941183006537,
+      "unet_iou": 0.7171717174891451,
+      "original_nuclei": 639,
+      "corrupted_nuclei": 752
+    },
+    "noise": {
+      "classical_dice": 0.7056000008,
+      "classical_iou": 0.5451174294868758,
+      "unet_dice": 0.11200251706779928,
+      "unet_iou": 0.059323446249071245,
+      "original_nuclei": 639,
+      "corrupted_nuclei": 611
+    },
+    "contrast": {
+      "classical_dice": 0.9753846161538462,
+      "classical_iou": 0.9519519520240962,
+      "unet_dice": 0.019312429180204007,
+      "unet_iou": 0.00975036622604751,
+      "original_nuclei": 639,
+      "corrupted_nuclei": 661
+    }
+  },
+  "interpretation": "Blur and noise reduce boundary clarity; classical Otsu is often more sensitive to low contrast, while the U-Net retains better local structure but still degrades under heavy corruption."
+}
