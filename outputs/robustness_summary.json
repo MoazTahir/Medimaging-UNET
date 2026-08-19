@@ -4,24 +4,24 @@
     "blur": {
       "classical_dice": 0.9187634802300504,
       "classical_iou": 0.8497340427530132,
-      "unet_dice": 0.8875000006944446,
-      "unet_iou": 0.7977528092412575,
+      "unet_dice": 0.8554216874163321,
+      "unet_iou": 0.7473684213481071,
       "original_nuclei": 639,
       "corrupted_nuclei": 752
     },
     "noise": {
       "classical_dice": 0.7056000008,
       "classical_iou": 0.5451174294868758,
-      "unet_dice": 0.0722837642385588,
-      "unet_iou": 0.03749709785958938,
+      "unet_dice": 0.16031128443579767,
+      "unet_iou": 0.08714044031846852,
       "original_nuclei": 639,
       "corrupted_nuclei": 611
     },
     "contrast": {
       "classical_dice": 0.9753846161538462,
       "classical_iou": 0.9519519520240962,
-      "unet_dice": 0.019312429180204007,
-      "unet_iou": 0.00975036622604751,
+      "unet_dice": 0.01931272102336265,
+      "unet_iou": 0.009750515007099251,
       "original_nuclei": 639,
       "corrupted_nuclei": 661
     }

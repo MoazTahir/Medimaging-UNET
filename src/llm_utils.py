@@ -110,6 +110,7 @@ def validate_and_fill_json(record, required_keys, default='uncertain'):
         if key not in record or record[key] in (None, ''):
             record[key] = default
             repaired = True
+    record = {key: record[key] for key in required_keys}
     return record, repaired
 
 
