@@ -12,12 +12,12 @@ The goal is to combine a descriptive multimodal model, classical image-analysis 
 
 ## Project structure
 
-- `src/run_pipeline.py` — full pipeline orchestration
-- `src/pipeline_utils.py` — dataset loading, segmentation helpers, plotting, and JSON saving
-- `src/llm_utils.py` — local Ollama calls for VLM and text generation
-- `src/unet_model.py` — compact U-Net implementation
-- `outputs/` — generated figures, model weights, and structured records
-- `requirements.txt` — Python dependencies
+- `src/run_pipeline.py`: full pipeline orchestration
+- `src/pipeline_utils.py`: dataset loading, segmentation helpers, plotting, and JSON saving
+- `src/llm_utils.py`: local Ollama calls for VLM and text generation
+- `src/unet_model.py`: compact U-Net implementation
+- `outputs/`: generated figures, model weights, and structured records
+- `requirements.txt`: Python dependencies
 
 ## Setup
 
@@ -50,15 +50,15 @@ This generates the outputs in the `outputs/` folder.
 
 The pipeline saves the following key artifacts:
 
-- `outputs/eda_sample_grid.png` — sample train images
-- `outputs/intensity_histogram.png` — intensity distribution
-- `outputs/naive_prompt.json` — repeated direct VLM description with a naive prompt
-- `outputs/optimized_prompt.json` — structured prompt and VLM response
-- `outputs/classical_summary.csv` and `outputs/classical_summary.json` — region feature summary and LLM interpretation
-- `outputs/unet_training_curve.png` — loss and validation metric curves
-- `outputs/validation_panels.png` — input, ground-truth, and prediction visualisation
-- `outputs/model_weights.pth` — trained U-Net weights
-- `outputs/test_hybrid_records.csv` — aggregated structured records for unseen test images
+- `outputs/eda_sample_grid.png`: sample train images
+- `outputs/intensity_histogram.png`: intensity distribution
+- `outputs/naive_prompt.json`: repeated direct VLM description with a naive prompt
+- `outputs/optimized_prompt.json`: structured prompt and VLM response
+- `outputs/classical_summary.csv` and `outputs/classical_summary.json`: region feature summary and LLM interpretation
+- `outputs/unet_training_curve.png`: loss and validation metric curves
+- `outputs/validation_panels.png`: input, ground-truth, and prediction visualisation
+- `outputs/model_weights.pth`: trained U-Net weights
+- `outputs/test_hybrid_records.csv`: aggregated structured records for unseen test images
 
 ## Notes
 
