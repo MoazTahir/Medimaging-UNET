@@ -1,15 +1,8 @@
 {
   "prompt": "Describe the image.",
-  "response_run_1": {
-    "image": {
-      "type": "photography",
-      "description": "The image appears to be a night sky photograph, featuring several bright blue points of light scattered across a dark background. These points of light are likely stars or artificial light sources, such as distant galaxies or nebulae, captured in a long-exposure photograph. The distribution of the points suggests a random pattern, typical of a deep-sky image where the camera captures faint celestial objects over a long period to enhance their visibility."
-    }
-  },
-  "response_run_2": {
-    "image": {
-      "type": "photography",
-      "description": "The image appears to be a night sky photograph, featuring several bright blue points of light scattered across a dark background. These points of light are likely stars or artificial light sources, such as distant galaxies or nebulae, captured in a long-exposure photograph. The distribution of the points suggests a random pattern, typical of a deep-sky image where the camera captures faint celestial objects over a long period to enhance their visibility."
-    }
-  }
+  "json_constrained": false,
+  "response_run_1": "The image appears to be a photograph of stars or celestial objects in the night sky. The dark background suggests a deep space scene, and the bright points of light are likely stars. The stars are not evenly distributed; some are grouped together in a loose cluster, while others are more isolated. The image has a slightly grainy texture, which is common in astronomical photography, especially when capturing faint objects. The stars are colored in shades of blue, which could indicate that they are hotter and more luminous than the cooler, yellow or white stars typically seen in the night sky.",
+  "response_run_2": "The image shows a dark background with several bright blue spots scattered throughout. The spots vary in size and shape, and some appear more elongated or distorted, while others are more circular. The overall pattern resembles a collection of faint celestial bodies or points of light, possibly indicative of stars or other luminous objects in space. The image has a grainy texture, suggesting it might be a digital representation or an image taken with a high-magnification camera or telescope.",
+  "runs_identical": false,
+  "note": "Runs use different temperature/seed sampling options to honestly demonstrate that repeated calls are not guaranteed to be identical."
 }

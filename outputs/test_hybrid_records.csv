@@ -1,13 +1,13 @@
-image_id,n_objects,mean_area,density_class,quality_flag
-test_000,8,200.25,sparse,ok
-test_001,14,215.571,normal,ok
-test_002,25,239.08,normal,ok
-test_003,19,218.211,normal,ok
-test_004,42,348.357,dense,ok
-test_005,15,447.267,normal,ok
-test_006,8,210.5,sparse,ok
-test_007,23,214.652,normal,ok
-test_008,23,249.13,normal,ok
-test_009,21,189.571,normal,ok
-test_010,35,394.771,dense,ok
-test_011,18,218.333,normal,ok
+image_id,n_objects,mean_area,mean_eccentricity,mean_solidity,mean_intensity,density_class,quality_flag,narrative,keys_were_auto_repaired,n_objects_class,mean_area_class,quality_flag_class
+test_000,8,192.375,0.6361736533607139,0.966591596641611,0.23165674321353436,normal,pass,"This image contains 8 distinct objects with an average area of approximately 192 pixels. The objects have a moderate level of eccentricity and a high degree of solidity, indicating they are well-defined and compact. The mean intensity value of 0.2316 suggests a relatively low contrast in the image. Overall, the segmentation is clear and the objects are well-separated, meeting the expected standards for this type of analysis.",False,,,
+test_001,14,202.071,,,,normal,normal,"This image contains 14 distinct objects with an average area of approximately 202 square units. The average area is relatively small, which suggests that the objects are likely small in size. The objects have a moderate level of compactness as indicated by the mean solidity of 0.947, and they have a moderate intensity level with a mean intensity of 0.238.",False,,,
+test_002,26,221.231,0.6736551796922815,0.9482263058662735,0.2440152122424199,uncertain,normal,"This image contains 26 distinct objects with an average area of approximately 221 square units. The objects have moderate levels of solidity and intensity, indicating a balanced segmentation result.",True,,,
+test_003,19,205.263,,,,uncertain,dense,This image has 19 objects with an average area of approximately 205 square units. The dense segmentation result suggests that the objects are of moderate size and are closely packed together.,True,,,
+test_004,43,330.628,,,,sparse,sparse,"This image contains a large number of objects (43) with relatively small average area (331 pixels), indicating a sparse segmentation result. The objects have a moderate level of compactness (mean solidity of 0.93). The intensity distribution of the objects is relatively uniform, as indicated by the mean intensity value of 0.26.",False,,,
+test_005,16,409.062,,,,uncertain,normal,"This image contains 16 distinct objects with an average area of approximately 409 square units. The objects have a moderate level of compactness as indicated by their mean eccentricity of 0.636. The objects also exhibit a high degree of solidity, with a mean solidity of 0.930. The segmentation results suggest a complex scene with multiple, relatively sized and compact objects.",True,normal,normal,
+test_006,8,199.125,,,,uncertain,normal,"This segmentation identifies eight objects with an average area of approximately 200 square units. The mean area is moderate, suggesting that the objects are of a similar size, and the mean intensity is relatively low, indicating a lighter or less dense material.",True,normal,,normal
+test_007,23,207.304,,,,uncertain,sparse,"This image features 23 distinct objects with an average area of about 207 square units, suggesting a relatively sparse segmentation pattern.",True,,,
+test_008,23,241.609,,,,uncertain,normal,"This image contains 23 distinct objects with an average area of approximately 242 pixels. The segmentation is of normal quality, as the number of objects and their average area are within expected ranges for this type of analysis.",True,,,
+test_009,21,179.571,,,,uncertain,normal,"The segmentation of image test_009 indicates the presence of 21 distinct objects with an average area of approximately 180 square units. The moderate average area and the number of objects suggest a normal segmentation, neither sparse nor dense. The objects appear to be of moderate size and density, with an intensity level of around 0.24, indicating a balanced distribution of brightness across the objects.",True,,,
+test_010,36,365.528,,,,dense,dense,"This image contains 36 objects with an average area of approximately 366 square units. The average area is relatively large, indicating that the segmentation model has captured significant structures in this image. The objects have a moderate level of solidity, with an average solidity of about 91%. The segmentation result is dense, which suggests that the model has segmented the image with high detail and accuracy.",False,,,
+test_011,20,185.1,,,,uncertain,normal,"This image contains 20 distinct objects with an average area of approximately 185.1 pixels. The mean area and the number of objects suggest a relatively normal segmentation result, indicating a moderate level of detail and complexity in the segmentation.",True,sparse,,normal

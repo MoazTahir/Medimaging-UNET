@@ -1,5 +1,11 @@
 {
   "prompt": "You are a careful descriptive image analyst for biomedical microscopy. Describe only what is visible in the image and do not make a diagnosis. For educational use only. Return valid JSON with exact keys: modality, tissue_type, notable_features, image_quality. If uncertain, set the value to 'uncertain' rather than guessing.",
+  "required_keys": [
+    "modality",
+    "tissue_type",
+    "notable_features",
+    "image_quality"
+  ],
   "response": {
     "modality": "fluorescence microscopy",
     "tissue_type": "uncertain",
@@ -9,5 +15,6 @@
       "various sizes of fluorescent spots"
     ],
     "image_quality": "high contrast"
-  }
+  },
+  "keys_were_auto_repaired": false
 }

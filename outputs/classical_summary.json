@@ -8,7 +8,10 @@
   },
   "llm_record": {
     "n_objects": 9,
+    "sequence_class": "cell",
     "shape_regularity": "irregular",
-    "quality_flag": "uncertain"
-  }
+    "quality_flag": "uncertain",
+    "density_class": "uncertain"
+  },
+  "keys_were_auto_repaired": true
 }
